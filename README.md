@@ -1,4 +1,4 @@
-# Transformers Converter
+# Transformers Whisper Converter
 
 > **Note**: Need to fine-tune Whisper for your language first? Check out [whisper-finetuner](https://github.com/markusingvarsson/transformers-whisper-finetuner)
 
